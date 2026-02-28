@@ -1,0 +1,18 @@
+[package]
+name = "tsuru-capital-task"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "parse-quote"
+path = "src/main.rs"
+
+[dependencies]
+dhat = "0.3.3"
+pcap-file = "2.0.0"
+
+[features]
+dhat-heap = []
+
+[profile.release]
+debug = true

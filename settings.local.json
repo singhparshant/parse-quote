@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cargo add tokio --features full)",
+      "Bash(cargo add dotenvy)",
+      "Bash(cargo add futures)",
+      "Bash(cargo add tracing)",
+      "Bash(cargo add tracing-subscriber --features env-filter)",
+      "Bash(cargo add anyhow)"
+    ]
+  }
+}
