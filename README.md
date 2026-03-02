@@ -3,7 +3,7 @@
 
 Parses a KOSPI 200 market data feed pcap and prints quote packets to stdout.
 
-## AI Assistance
+## AI Usage Disclosure
 
 Claude (Anthropic) was used during development for Rust syntax, binary data handling (Ethernet/IPv4/UDP frame parsing, byte-level field extraction), and documentation.
 
